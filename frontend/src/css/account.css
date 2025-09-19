@@ -1,0 +1,62 @@
+.profile-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 350px;
+  background-color: #ffffff;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1050;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-sidebar.show {
+  transform: translateX(0);
+}
+
+.profile-body {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+  scroll-behavior: smooth;
+  padding: 1.5rem;
+}
+
+.profile-header {
+  background-color: #ffffff;
+  z-index: 1;
+}
+
+.sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1040;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.profile-body i.bi {
+  font-size: 2.5rem;
+}
+
+.profile-body .badge {
+  font-size: 0.8rem;
+  padding: 0.4em 0.6em;
+}
+
+.profile-actions {
+  padding: 1rem;
+  border-top: 1px solid #eee;
+}

@@ -1,0 +1,136 @@
+Restaurant_id,Id,Ingredient,Unit,Shelf_life,Threshold
+1,1,Paneer,g,7,500
+1,2,Yogurt,g,14,1000
+1,3,Ginger,g,30,200
+1,4,Garlic,g,30,200
+1,5,Red Chili Powder,g,365,100
+1,6,Turmeric Powder,g,365,100
+1,7,Cumin Powder,g,365,100
+1,8,Coriander Powder,g,356,100
+1,9,Chaat Masala,g,365,100
+1,10,Lemon,g,14,5
+1,11,Oil,ml,180,2000
+1,12,Mushroom,g,5,500
+1,13,Garam Masala,g,365,100
+1,14,Spinach,g,5,300
+1,15,Green Peas,g,7,500
+1,16,Potato,g,30,1000
+1,17,Green Chili,g,10,100
+1,18,Breadcrumbs,g,3,300
+1,19,Oil For Fry,ml,180,2000
+1,20,Cheese,g,14,500
+1,21,Coriander Leaves,g,5,200
+1,22,Black Pepper,g,365,100
+1,23,Onion,g,30,1000
+1,24,Gram Flour,g,90,500
+1,25,Carom Seeds,g,365,50
+1,26,Cumin Seeds,g,365,100
+1,27,Maida,g,90,1000
+1,28,Sweet Corn,g,7,500
+1,29,Tomato,g,7,1000
+1,30,Basil,g,5,50
+1,31,Olive Oil,ml,180,1000
+1,32,Salt,g,365,1000
+1,33,Pepper,g,365,100
+1,34,Water,ml,365,10000
+1,35,Cream,ml,7,500
+1,36,Tofu,g,7,500
+1,37,Carrot,g,14,1000
+1,38,Cabbage,g,14,1000
+1,39,Soy Sauce,ml,90,500
+1,40,Vinegar,ml,90,500
+1,41,Noodles,g,90,1000
+1,42,Cornflour,g,90,500
+1,43,Butter,g,14,500
+1,44,Lettuce,g,5,300
+1,45,Cucumber,g,7,500
+1,46,Chickpeas,g,365,1000
+1,47,Bell Pepper,g,10,500
+1,48,Almonds,g,365,200
+1,49,Nachos,g,30,300
+1,50,Black Beans,g,365,500
+1,51,Jalapenos,g,30,200
+1,52,Salsa,g,90,300
+1,53,Mayonnaise,g,90,500
+1,54,Apple,g,10,5
+1,55,Pineapple,g,7,2
+1,56,Rice Flour,g,90,500
+1,57,Urad Dal,g,365,1000
+1,58,Mustard Seeds,g,365,100
+1,59,Curry Leaves,g,5,100
+1,60,Rice,g,365,2000
+1,61,Toor Dal,g,365,1000
+1,62,Tamarind,g,180,300
+1,63,Asafoetida,g,365,20
+1,64,Red Chili,g,365,100
+1,65,Drumstick,g,7,500
+1,66,Capsicum,g,10,500
+1,67,Chili Sauce,ml,90,500
+1,68,Sugar,g,365,1000
+1,69,Beans,g,7,500
+1,70,Spring Roll Sheets,pcs,30,50
+1,71,Szechuan Sauce,ml,90,300
+1,72,Curry Powder,g,365,100
+1,73,Tortilla,pcs,30,30
+1,74,Tomato Salsa,g,90,300
+1,75,Olives,g,30,300
+1,76,Kasuri Methi,g,365,50
+1,77,Coconut Milk,ml,7,500
+1,78,Kadai Masala,g,365,100
+1,79,Cauliflower,g,10,500
+1,80,Okra,g,5,500
+1,81,Black Lentils,g,365,1000
+1,82,Red Kidney Beans,g,365,1000
+1,83,Cashew,g,365,300
+1,84,Saffron,g,365,5
+1,85,Oregano,g,365,50
+1,86,Wheat Flour,g,90,2000
+1,87,Yeast,g,30,50
+1,88,Milk,ml,3,2000
+1,89,Radish,g,7,500
+1,90,Ghee,g,180,500
+1,91,Cloves,g,365,50
+1,92,Cardamom,g,365,50
+1,93,Cinnamon,g,365,50
+1,94,Biryani Masala,g,365,100
+1,95,Mint Leaves,g,5,100
+1,96,Mozzarella Cheese,g,14,500
+1,97,Basil Leaves,g,5,50
+1,98,Spaghetti Pasta,g,90,1000
+1,99,Pasta,g,90,1000
+1,100,Bread,pcs,3,10
+1,101,Green Chutney,ml,30,300
+1,102,Burger Bun,pcs,5,10
+1,103,Burger Patty,pcs,7,10
+1,104,Mustard Sauce,g,90,200
+1,105,Red Chutney,ml,30,300
+1,106,Mint Mayonnaise,g,90,300
+1,107,Puris,pcs,7,50
+1,108,Tamarind Chutney,ml,30,300
+1,109,Mint,g,5,100
+1,110,Puffed Rice,g,30,500
+1,111,Sev,g,30,300
+1,112,Flat Puris,pcs,7,50
+1,113,Pav,pcs,3,10
+1,114,Pomegranate,g,14,3
+1,115,Peanut,g,90,300
+1,116,Chole Masala,g,365,100
+1,117,Khoya,g,5,500
+1,118,Baking Soda,g,365,50
+1,119,Chhena,g,5,500
+1,120,Pistachio,g,365,200
+1,121,Baking Powder,g,365,50
+1,122,Raisin,g,365,200
+1,123,Cocoa Powder,g,365,200
+1,124,Dark Chocolate,g,365,300
+1,125,Mango,g,7,3
+1,126,Gelatin,g,365,50
+1,127,Vanilla Essence,ml,365,50
+1,128,Soda,ml,30,10
+1,129,Mixed Fruit Juice,ml,14,1000
+1,130,Tea,g,365,200
+1,131,Green Tea,g,365,100
+1,132,Honey,g,365,300
+1,133,Coffee,g,365,200
+1,134,Ice Cream,ml,30,1000
+1,135,Chocolate,g,30,300

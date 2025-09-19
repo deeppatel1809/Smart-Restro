@@ -1,0 +1,21 @@
+.table th,
+.table td {
+  vertical-align: middle;
+}
+
+h2 {
+  font-weight: 700;
+}
+
+html {
+  scroll-behavior: auto !important;
+}
+
+.modal .fade {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.modal.fade.show {
+  opacity: 1;
+}

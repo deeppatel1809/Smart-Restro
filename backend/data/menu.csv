@@ -1,0 +1,131 @@
+Restaurant_id,Category,Name,Description,Price
+1,Starters,Paneer Tikka,Marinated paneer cubes grilled to perfection and served with mint chutney.,210.0
+1,Starters,Tandoori Mushroom,Mushrooms marinated in a spiced yogurt mixture and cooked in a tandoor.,220.0
+1,Starters,Hara Bhara Kabab,Green vegetable and spinach patties served with chutney.,160.0
+1,Starters,Cheese Kabab,"Grilled cheese and spice mixture shaped into kebabs, served with mint chutney.",200.0
+1,Starters,Veg Pakora,Assorted vegetables dipped in seasoned batter and deep-fried to crispy perfection.,150.0
+1,Starters,Vegetable Samosa,Deep-fried pastry filled with spiced potatoes and mixed vegetables.,120.0
+1,Starters,Cheese Corn Roll,"Crispy rolls filled with a creamy blend of cheese and sweet corn, served with a tangy dip.",210.0
+1,Starters,Corn Cheese Balls,"Fried balls made with corn, cheese, and spices.",130.0
+1,Soups,Tomato Soup,"A tangy soup made with tomatoes, garlic, and basil.",80.0
+1,Soups,Cheese Corn Tomato,"Smooth tomato soup enriched with cream, cheese, juicy corn and herbs.",100.0
+1,Soups,Hot & Sour Soup,Tangy and spicy soup with vegetables and tofu.,110.0
+1,Soups,Veg Manchow Soup,"Spicy Indo-Chinese soup with vegetables, topped with crispy noodles.",110.0
+1,Soups,Veg Sweet Corn Soup,A comforting soup made with sweet corn and vegetables.,90.0
+1,Soups,Mushroom Soup,Creamy soup made with fresh mushrooms and herbs.,120.0
+1,Salads,Tomato Basil Salad,Juicy tomatoes paired with fresh basil and olive oil.,90.0
+1,Salads,Green Salad,Fresh mix of vegetables tossed with lemon dressing.,80.0
+1,Salads,Crispy Veg Salad,Fresh salad with crispy fried vegetables and dressing.,120.0
+1,Salads,Nacho Salad,"Crisp nachos topped with fresh vegetables, beans, and sauces.",150.0
+1,Salads,Russian Salad,Creamy salad made with vegetables and fruits in mayonnaise.,100.0
+1,Salads,Cucumber Salad,Refreshing salad with sliced cucumbers and herbs.,80.0
+1,South Indian,Masala Dosa,"Crispy crepes filled with spiced mashed potatoes, served with chutneys.",130.0
+1,South Indian,Idli Sambhar,Steamed rice cakes served with a spicy lentil soup.,120.0
+1,South Indian,Medu Vada,Deep-fried savory doughnuts made from urad dal batter.,100.0
+1,South Indian,Mixed Vegetable Uttapam,"Uttapam topped with a colorful mix of vegetables like carrots, tomatoes, onions, and capsicum",90.0
+1,Chinese Fusion,Veg Manchurian,Vegetable balls in a sweet and spicy Chinese-inspired sauce.,180.0
+1,Chinese Fusion,Chili Paneer,Paneer cubes tossed in a spicy Indo-Chinese sauce with vegetables.,200.0
+1,Chinese Fusion,Chilli Mushroom,Mushrooms stir-fried with onions and peppers in a spicy sauce.,190.0
+1,Chinese Fusion,Crispy Veg,Assorted vegetables battered and deep-fried until crispy.,160.0
+1,Chinese Fusion,Veg Fingers,"Finger-shaped vegetable fritters, crispy and flavorful.",130.0
+1,Chinese Fusion,Veg Spring Roll,"Crispy rolls filled with mixed vegetables, served with dipping sauce.",130.0
+1,Chinese Fusion,Szechuan Veg Balls,Vegetable balls tossed in spicy Szechuan sauce.,160.0
+1,Chinese Fusion,Chili Garlic Noodles,Noodles stir-fried with vegetables in a spicy chili garlic sauce.,180.0
+1,Chinese Fusion,Mushroom Chowmein,Stir-fried noodles tossed with mushrooms and vegetables in a savory sauce.,180.0
+1,Chinese Fusion,Paneer Chowmein,Stir-fried noodles with paneer and assorted vegetables in a flavorful sauce.,190.0
+1,Chinese Fusion,Veg Hakka Noodles,Stir-fried noodles with vegetables and a tangy sauce.,160.0
+1,Chinese Fusion,Curry Noodles,Noodles tossed with vegetables in a spicy curry-flavored sauce.,180.0
+1,Mexican,Mexican Burrito,"Flour tortilla wrapped with rice, beans, vegetables, salsa, and sour cream.",160.0
+1,Mexican,Loaded Nachos,"Crispy nachos topped with cheese, beans, jalapeños, olives, and salsa.",150.0
+1,Mexican,Mexican Quesadilla,"Grilled tortilla stuffed with cheese, peppers, and spiced vegetables.",140.0
+1,Mexican,Mexican Hot Pot,"Flavored rice topped with beans, veggies, corn, salsa, and cheese.",150.0
+1,Main Course,Paneer Butter Masala,"A rich and creamy curry made with paneer, butter, cream, and a blend of Indian spices.",240.0
+1,Main Course,Malai Kofta,Fried paneer and potato balls in a creamy and flavorful tomato gravy.,230.0
+1,Main Course,Vegetable Korma,Mixed vegetables cooked in a creamy coconut milk-based gravy.,190.0
+1,Main Course,Paneer Bhurji,"Scrambled paneer cooked with onions, tomatoes, and spices.",170.0
+1,Main Course,Aloo Mutter,Potatoes and peas cooked in a mildly spiced creamy tomato-based gravy.,160.0
+1,Main Course,Palak Paneer,Paneer cooked in a creamy spinach gravy with a blend of spices.,220.0
+1,Main Course,Matar Paneer,Paneer cooked with peas in a spiced gravy.,200.0
+1,Main Course,Kadai Paneer,"Paneer cooked in a rich, spicy tomato gravy with bell peppers and a blend of aromatic spices.",220.0
+1,Main Course,Mushroom Masala,Mushrooms cooked in a spiced tomato gravy with cream.,210.0
+1,Main Course,Malai Paneer,Soft paneer cubes cooked in a rich and creamy gravy with aromatic spices.,230.0
+1,Main Course,Aloo Gobi,"A dry, spiced curry made with potatoes and cauliflower.",150.0
+1,Main Course,Paneer Tikka Masala,Grilled paneer cubes simmered in a spiced tomato-based gravy.,240.0
+1,Main Course,Bhindi Masala,Okra cooked in a flavorful dry curry with onions and spices.,150.0
+1,Main Course,Dal Makhani,"A creamy and flavorful lentil curry made with black lentils, kidney beans, and butter.",150.0
+1,Main Course,Rajma Chawal,Kidney beans cooked in a spiced curry and served with steamed rice.,160.0
+1,Main Course,Mix Veg Curry,"A medley of vegetables cooked in a rich, flavorful curry with spices.",180.0
+1,Main Course,Shahi Paneer,"Paneer cooked in a rich, creamy gravy with cashews, almonds, and aromatic spices.",250.0
+1,Main Course,Chana Masala,"Chickpeas simmered in a spicy tomato-onion gravy, flavored with traditional Indian spices.",170.0
+1,Main Course,Cheese Tomato,"A delightful combination of melted cheese and tangy tomato sauce, seasoned with herbs.",160.0
+1,Main Course,Paneer Lababdar,"Paneer cubes in a creamy, mildly tangy tomato and cashew-based gravy.",240.0
+1,Indian Breads,Chapati,Thin whole wheat flatbread cooked on a griddle.,20.0
+1,Indian Breads,Tandoori Roti,Whole wheat flatbread cooked in a tandoor oven.,30.0
+1,Indian Breads,Plain Naan,Traditional soft leavened bread baked in a tandoor.,40.0
+1,Indian Breads,Butter Naan,"Soft, buttery flatbread baked in a tandoor.",70.0
+1,Indian Breads,Cheese Naan,"Naan stuffed with melted cheese, baked to perfection.",90.0
+1,Indian Breads,Garlic Naan,Soft leavened bread infused with garlic and baked in a tandoor.,80.0
+1,Indian Breads,Cheese Garlic Naan,"Soft naan stuffed with garlic and cheese, baked in a tandoor.",120.0
+1,Indian Breads,Stuffed Naan,"A soft, Indian flatbread stuffed with paneer, potatoes, and spices.",130.0
+1,Indian Breads,Aloo Paratha,"Whole wheat flatbread stuffed with spiced mashed potatoes, cooked on a griddle.",80.0
+1,Indian Breads,Mooli Paratha,Grated radish-stuffed flatbread cooked until crisp and golden.,70.0
+1,Indian Breads,Lachha Paratha,Multi-layered flatbread served with curry.,110.0
+1,Indian Breads,Paneer Paratha,"Flatbread stuffed with seasoned paneer, cooked until golden brown.",90.0
+1,Rice & Biryani,Jeera Rice,Fragrant rice cooked with cumin and ghee.,120.0
+1,Rice & Biryani,Veg Pulao,"A mild, fragrant rice dish made with vegetables and spices.",140.0
+1,Rice & Biryani,Veg Biryani,"A fragrant rice dish made with mixed vegetables, spices, and saffron.",180.0
+1,Rice & Biryani,Veg Dum Biryani,"Fragrant basmati rice cooked with mixed vegetables and aromatic spices, sealed and slow-cooked.",210.0
+1,Rice & Biryani,Veg Fried Rice,Stir-fried rice with vegetables and soy sauce.,160.0
+1,Rice & Biryani,Szechuan Fried Rice,"Spicy fried rice with vegetables, flavored with Szechuan sauce.",170.0
+1,Pizza & Pasta,Margherita Pizza,"Simple pizza with tomato sauce, mozzarella, and basil.",160.0
+1,Pizza & Pasta,Cheese Corn Pizza,Pizza topped with sweet corn and melted cheese.,180.0
+1,Pizza & Pasta,Paneer Tikka Pizza,Pizza topped with paneer tikka and Indian spices.,210.0
+1,Pizza & Pasta,Veggie Supreme Pizza,Loaded veggie pizza with exotic toppings and cheese.,220.0
+1,Pizza & Pasta,Spaghetti,"Classic pasta dish with sauce and seasoning, served hot.",170.0
+1,Pizza & Pasta,Red Sauce Pasta,Pasta cooked in rich tomato-based red sauce with herbs.,170.0
+1,Pizza & Pasta,White Sauce Pasta,Creamy white sauce pasta with vegetables and cheese.,180.0
+1,Pizza & Pasta,Mix Sauce Pasta,Pasta tossed in a blend of red and white sauces with vegetables.,190.0
+1,Sandwiches & Burgers,Veg Delight Sandwich,Grilled sandwich filled with assorted vegetables and cheese.,130.0
+1,Sandwiches & Burgers,Cheese Grilled Sandwich,Grilled sandwich with seasoned grilled vegetables and cheese.,130.0
+1,Sandwiches & Burgers,Paneer Tikka Sandwich,"Spicy grilled paneer, onions, capsicum, and green chutney on multigrain bread.",120.0
+1,Sandwiches & Burgers,Mexican Sandwich,Grilled Sandwich filled with spicy vegetables and Mexican seasoning.,140.0
+1,Sandwiches & Burgers,Corn Paneer Sandwich,Toasted sandwich with a mix of corn and paneer in creamy dressing.,140.0
+1,Sandwiches & Burgers,Classic Veg Burger,"Crispy vegetable patty with lettuce, tomato, onion, and cheese in a soft bun.",120.0
+1,Sandwiches & Burgers,Aloo Tikki Burger,"Spiced mashed potato patty with onions, chutney, and mayo in a sesame bun.",100.0
+1,Sandwiches & Burgers,Paneer Burger,"Grilled paneer slice with Indian spices, onions, and mint mayo in a toasted bun.",140.0
+1,Sandwiches & Burgers,Cheese Burst Veg Burger,"Veg patty with melted cheese center, topped with creamy sauces and lettuce.",150.0
+1,Sandwiches & Burgers,Mexican Bean Burger,"Spicy kidney bean patty with salsa, jalapeños, and cheese in a toasted bun.",140.0
+1,Street Food,Pani Puri,"Crispy hollow puris filled with spicy tamarind water, chickpeas, and potatoes.",80.0
+1,Street Food,Bhel Puri,"Puffed rice mixed with sev, onions, tomatoes, tamarind chutney, and spices.",90.0
+1,Street Food,Sev Puri,"Crunchy flat puris topped with potatoes, onions, chutneys, and sev.",80.0
+1,Street Food,Dahi Puri,"Mini puris filled with potatoes, yogurt, chutneys, and sev.",90.0
+1,Street Food,Samosa,Deep-fried pastry filled with spiced potatoes and peas.,60.0
+1,Street Food,Raj Kachori,"Large crispy shell filled with assorted chaat items, topped with yogurt and chutneys.",120.0
+1,Street Food,Vada Pav,Spiced potato fritter in a bun served with chutneys.,70.0
+1,Street Food,Dabeli,"Spicy mashed potato mixture in a bun topped with peanuts, sev, and chutneys.",70.0
+1,Street Food,Aloo Tikki,Spiced potato patties served with tamarind and mint chutneys.,80.0
+1,Street Food,Vegetable Momos,"Steamed dumplings filled with spiced vegetables, served with red chutney.",90.0
+1,Street Food,Pav Bhaji,Mashed vegetable curry served with buttered pav buns.,110.0
+1,Street Food,Chole Bhature,Spicy chickpea curry served with deep-fried bread.,120.0
+1,Desserts,Gulab Jamun,"Soft, melt-in-mouth milk-solid dumplings soaked in sugar syrup.",100.0
+1,Desserts,Rasgulla,Spongy balls made from chhena soaked in light sugar syrup.,100.0
+1,Desserts,Rabri,Thickened sweetened milk dessert flavored with cardamom and saffron.,90.0
+1,Desserts,Jalebi,"Deep-fried spirals soaked in sugar syrup, served hot.",70.0
+1,Desserts,Gajar Ka Halwa,"Slow-cooked carrot dessert rich with milk, ghee, and dry fruits.",140.0
+1,Desserts,Kheer,Traditional Indian rice pudding flavored with cardamom and dry fruits.,120.0
+1,Desserts,Brownie,"Rich and fudgy chocolate dessert, often served warm.",100.0
+1,Desserts,Chocolate Lava Cake,Warm chocolate cake with a gooey molten center.,130.0
+1,Desserts,Mango Mousse,Light and airy dessert made with fresh mango pulp and cream.,120.0
+1,Desserts,Ice Cream,Creamy frozen dessert available in various flavors.,60.0
+1,Beverages,Mint Mojito,"Cool beverage with mint leaves, lime juice, and soda.",90.0
+1,Beverages,Lemonade,"Refreshing drink made with lemon juice, sugar, and water.",60.0
+1,Beverages,Fruit Punch,Mixed fruit beverage with a sweet and tangy flavor.,100.0
+1,Beverages,Masala Chai,"Strong Indian tea spiced with cardamom, ginger, and cloves.",50.0
+1,Beverages,Iced Tea,Chilled tea served with lemon and sweetener.,80.0
+1,Beverages,Green Tea,Light and healthy tea rich in antioxidants.,60.0
+1,Beverages,Mango Lassi,Rich and creamy mango-flavored yogurt drink.,80.0
+1,Beverages,Sweet Lassi,A refreshing sweetened yogurt drink flavored with cardamom.,70.0
+1,Beverages,Cold Coffee with Ice Cream,Chilled coffee topped with a scoop of ice cream.,140.0
+1,Beverages,Cold Coffee,Chilled coffee blended with milk and ice.,90.0
+1,Beverages,Chocolate Shake,Creamy milkshake blended with rich chocolate.,130.0
+1,Beverages,Vanilla Shake,Smooth milkshake flavored with vanilla essence.,120.0

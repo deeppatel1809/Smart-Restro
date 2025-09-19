@@ -1,0 +1,1053 @@
+Restaurant_id,Name,Ingredient,Quantity,Unit
+1,Paneer Tikka,Paneer,150,g
+1,Paneer Tikka,Yogurt,50,g
+1,Paneer Tikka,Ginger,5,g
+1,Paneer Tikka,Garlic,5,g
+1,Paneer Tikka,Red Chili Powder,2,g
+1,Paneer Tikka,Turmeric Powder,1,g
+1,Paneer Tikka,Cumin Powder,1,g
+1,Paneer Tikka,Coriander Powder,1,g
+1,Paneer Tikka,Chaat Masala,2,g
+1,Paneer Tikka,Lemon,5,g
+1,Paneer Tikka,Oil,5,ml
+1,Tandoori Mushroom,Mushroom,100,g
+1,Tandoori Mushroom,Yogurt,50,g
+1,Tandoori Mushroom,Ginger,5,g
+1,Tandoori Mushroom,Garlic,5,g
+1,Tandoori Mushroom,Red Chili Powder,2,g
+1,Tandoori Mushroom,Turmeric Powder,1,g
+1,Tandoori Mushroom,Cumin Powder,1,g
+1,Tandoori Mushroom,Coriander Powder,1,g
+1,Tandoori Mushroom,Garam Masala,2,g
+1,Tandoori Mushroom,Oil,5,ml
+1,Hara Bhara Kabab,Spinach,50,g
+1,Hara Bhara Kabab,Green Peas,40,g
+1,Hara Bhara Kabab,Potato,60,g
+1,Hara Bhara Kabab,Ginger,5,g
+1,Hara Bhara Kabab,Green Chili,2,g
+1,Hara Bhara Kabab,Chaat Masala,1,g
+1,Hara Bhara Kabab,Cumin Powder,1,g
+1,Hara Bhara Kabab,Coriander Powder,1,g
+1,Hara Bhara Kabab,Breadcrumbs,20,g
+1,Hara Bhara Kabab,Oil For Fry,300,ml
+1,Cheese Kabab,Cheese,80,g
+1,Cheese Kabab,Potato,50,g
+1,Cheese Kabab,Green Chili,2,g
+1,Cheese Kabab,Coriander Leaves,5,g
+1,Cheese Kabab,Chaat Masala,1,g
+1,Cheese Kabab,Black Pepper,1,g
+1,Cheese Kabab,Breadcrumbs,20,g
+1,Cheese Kabab,Oil For Fry,300,ml
+1,Veg Pakora,Onion,30,g
+1,Veg Pakora,Potato,30,g
+1,Veg Pakora,Spinach,20,g
+1,Veg Pakora,Gram Flour,50,g
+1,Veg Pakora,Carom Seeds,1,g
+1,Veg Pakora,Red Chili Powder,2,g
+1,Veg Pakora,Cumin Seeds,1,g
+1,Veg Pakora,Turmeric Powder,1,g
+1,Veg Pakora,Oil For Fry,300,ml
+1,Vegetable Samosa,Potato,60,g
+1,Vegetable Samosa,Green Peas,30,g
+1,Vegetable Samosa,Cumin Seeds,1,g
+1,Vegetable Samosa,Coriander Powder,1,g
+1,Vegetable Samosa,Red Chili Powder,1,g
+1,Vegetable Samosa,Turmeric Powder,1,g
+1,Vegetable Samosa,Maida,50,g
+1,Vegetable Samosa,Oil For Fry,300,ml
+1,Cheese Corn Roll,Cheese,60,g
+1,Cheese Corn Roll,Sweet Corn,40,g
+1,Cheese Corn Roll,Green Chili,2,g
+1,Cheese Corn Roll,Black Pepper,1,g
+1,Cheese Corn Roll,Chaat Masala,1,g
+1,Cheese Corn Roll,Breadcrumbs,20,g
+1,Cheese Corn Roll,Maida,30,g
+1,Cheese Corn Roll,Oil For Fry,300,ml
+1,Corn Cheese Balls,Cheese,50,g
+1,Corn Cheese Balls,Sweet Corn,40,g
+1,Corn Cheese Balls,Potato,30,g
+1,Corn Cheese Balls,Black Pepper,1,g
+1,Corn Cheese Balls,Chaat Masala,1,g
+1,Corn Cheese Balls,Breadcrumbs,20,g
+1,Corn Cheese Balls,Oil For Fry,300,ml
+1,Tomato Soup,Tomato,150,g
+1,Tomato Soup,Garlic,5,g
+1,Tomato Soup,Basil,3,g
+1,Tomato Soup,Onion,30,g
+1,Tomato Soup,Olive Oil,10,ml
+1,Tomato Soup,Salt,2,g
+1,Tomato Soup,Pepper,1,g
+1,Tomato Soup,Water,200,ml
+1,Cheese Corn Tomato,Tomato,120,g
+1,Cheese Corn Tomato,Cream,30,ml
+1,Cheese Corn Tomato,Cheese,40,g
+1,Cheese Corn Tomato,Sweet Corn,50,g
+1,Cheese Corn Tomato,Garlic,5,g
+1,Cheese Corn Tomato,Basil,3,g
+1,Cheese Corn Tomato,Onion,30,g
+1,Cheese Corn Tomato,Olive Oil,10,ml
+1,Cheese Corn Tomato,Salt,2,g
+1,Cheese Corn Tomato,Pepper,1,g
+1,Cheese Corn Tomato,Water,200,ml
+1,Hot & Sour Soup,Tofu,60,g
+1,Hot & Sour Soup,Carrot,40,g
+1,Hot & Sour Soup,Cabbage,40,g
+1,Hot & Sour Soup,Green Chili,3,g
+1,Hot & Sour Soup,Ginger,5,g
+1,Hot & Sour Soup,Garlic,5,g
+1,Hot & Sour Soup,Soy Sauce,15,ml
+1,Hot & Sour Soup,Vinegar,10,ml
+1,Hot & Sour Soup,Black Pepper,2,g
+1,Hot & Sour Soup,Salt,2,g
+1,Hot & Sour Soup,Water,250,ml
+1,Veg Manchow Soup,Carrot,40,g
+1,Veg Manchow Soup,Cabbage,40,g
+1,Veg Manchow Soup,Sweet Corn,30,g
+1,Veg Manchow Soup,Green Chili,3,g
+1,Veg Manchow Soup,Ginger,5,g
+1,Veg Manchow Soup,Garlic,5,g
+1,Veg Manchow Soup,Soy Sauce,15,ml
+1,Veg Manchow Soup,Salt,2,g
+1,Veg Manchow Soup,Pepper,2,g
+1,Veg Manchow Soup,Noodles,20,g
+1,Veg Manchow Soup,Water,250,ml
+1,Veg Sweet Corn Soup,Sweet Corn,80,g
+1,Veg Sweet Corn Soup,Carrot,40,g
+1,Veg Sweet Corn Soup,Onion,30,g
+1,Veg Sweet Corn Soup,Garlic,5,g
+1,Veg Sweet Corn Soup,Ginger,5,g
+1,Veg Sweet Corn Soup,Salt,2,g
+1,Veg Sweet Corn Soup,Pepper,1,g
+1,Veg Sweet Corn Soup,Water,250,ml
+1,Veg Sweet Corn Soup,Cornflour,10,g
+1,Mushroom Soup,Mushroom,120,g
+1,Mushroom Soup,Cream,30,ml
+1,Mushroom Soup,Garlic,5,g
+1,Mushroom Soup,Onion,30,g
+1,Mushroom Soup,Black Pepper,1,g
+1,Mushroom Soup,Salt,2,g
+1,Mushroom Soup,Butter,10,g
+1,Mushroom Soup,Water,200,ml
+1,Tomato Basil Salad,Tomato,100,g
+1,Tomato Basil Salad,Basil,5,g
+1,Tomato Basil Salad,Olive Oil,15,ml
+1,Tomato Basil Salad,Salt,2,g
+1,Tomato Basil Salad,Pepper,1,g
+1,Tomato Basil Salad,Lemon,5,g
+1,Green Salad,Lettuce,50,g
+1,Green Salad,Cucumber,40,g
+1,Green Salad,Carrot,30,g
+1,Green Salad,Tomato,30,g
+1,Green Salad,Onion,30,g
+1,Green Salad,Lemon,5,g
+1,Green Salad,Salt,2,g
+1,Green Salad,Pepper,1,g
+1,Crispy Veg Salad,Lettuce,50,g
+1,Crispy Veg Salad,Cucumber,50,g
+1,Crispy Veg Salad,Olive Oil,10,ml
+1,Crispy Veg Salad,Vinegar,5,ml
+1,Crispy Veg Salad,Onion,20,g
+1,Crispy Veg Salad,Carrot,20,g
+1,Crispy Veg Salad,Chickpeas,30,g
+1,Crispy Veg Salad,Potato,20,g
+1,Crispy Veg Salad,Bell Pepper,10,g
+1,Crispy Veg Salad,Almonds,10,g
+1,Nacho Salad,Nachos,70,g
+1,Nacho Salad,Tomato,40,g
+1,Nacho Salad,Onion,30,g
+1,Nacho Salad,Black Beans,50,g
+1,Nacho Salad,Sweet Corn,30,g
+1,Nacho Salad,Cheese,30,g
+1,Nacho Salad,Cream,20,ml
+1,Nacho Salad,Jalapenos,5,g
+1,Nacho Salad,Salsa,30,g
+1,Nacho Salad,Lettuce,20,g
+1,Nacho Salad,Salt,2,g
+1,Russian Salad,Carrot,50,g
+1,Russian Salad,Green Peas,50,g
+1,Russian Salad,Potato,50,g
+1,Russian Salad,Mayonnaise,30,g
+1,Russian Salad,Apple,30,g
+1,Russian Salad,Pineapple,30,g
+1,Russian Salad,Salt,2,g
+1,Russian Salad,Pepper,1,g
+1,Cucumber Salad,Cucumber,100,g
+1,Cucumber Salad,Lemon,5,g
+1,Cucumber Salad,Salt,2,g
+1,Cucumber Salad,Pepper,1,g
+1,Masala Dosa,Rice Flour,100,g
+1,Masala Dosa,Urad Dal,20,g
+1,Masala Dosa,Potato,150,g
+1,Masala Dosa,Onion,50,g
+1,Masala Dosa,Green Chili,5,g
+1,Masala Dosa,Mustard Seeds,2,g
+1,Masala Dosa,Curry Leaves,3,g
+1,Masala Dosa,Turmeric Powder,1,g
+1,Masala Dosa,Oil,15,ml
+1,Masala Dosa,Salt,2,g
+1,Masala Dosa,Water,100,ml
+1,Masala Dosa,Coriander Leaves,5,g
+1,Idli Sambhar,Rice,100,g
+1,Idli Sambhar,Urad Dal,30,g
+1,Idli Sambhar,Toor Dal,50,g
+1,Idli Sambhar,Tamarind,10,g
+1,Idli Sambhar,Mustard Seeds,2,g
+1,Idli Sambhar,Curry Leaves,3,g
+1,Idli Sambhar,Asafoetida,1,g
+1,Idli Sambhar,Red Chili,3,g
+1,Idli Sambhar,Carrot,30,g
+1,Idli Sambhar,Tomato,30,g
+1,Idli Sambhar,Drumstick,30,g
+1,Idli Sambhar,Oil,10,ml
+1,Idli Sambhar,Salt,2,g
+1,Idli Sambhar,Water,300,ml
+1,Medu Vada,Urad Dal,150,g
+1,Medu Vada,Green Chili,5,g
+1,Medu Vada,Ginger,5,g
+1,Medu Vada,Curry Leaves,3,g
+1,Medu Vada,Black Pepper,1,g
+1,Medu Vada,Salt,3,g
+1,Medu Vada,Oil For Fry,500,ml
+1,Medu Vada,Water,50,ml
+1,Mixed Vegetable Uttapam,Rice Flour,100,g
+1,Mixed Vegetable Uttapam,Urad Dal,20,g
+1,Mixed Vegetable Uttapam,Carrot,30,g
+1,Mixed Vegetable Uttapam,Tomato,30,g
+1,Mixed Vegetable Uttapam,Onion,30,g
+1,Mixed Vegetable Uttapam,Capsicum,20,g
+1,Mixed Vegetable Uttapam,Green Chili,5,g
+1,Mixed Vegetable Uttapam,Mustard Seeds,2,g
+1,Mixed Vegetable Uttapam,Curry Leaves,3,g
+1,Mixed Vegetable Uttapam,Oil,15,ml
+1,Mixed Vegetable Uttapam,Water,100,ml
+1,Mixed Vegetable Uttapam,Salt,2,g
+1,Veg Manchurian,Cabbage,50,g
+1,Veg Manchurian,Carrot,50,g
+1,Veg Manchurian,Capsicum,50,g
+1,Veg Manchurian,Maida,30,g
+1,Veg Manchurian,Garlic,5,g
+1,Veg Manchurian,Ginger,5,g
+1,Veg Manchurian,Soy Sauce,20,ml
+1,Veg Manchurian,Chili Sauce,15,ml
+1,Veg Manchurian,Salt,2,g
+1,Veg Manchurian,Sugar,5,g
+1,Veg Manchurian,Oil For Fry,100,ml
+1,Veg Manchurian,Cornflour,20,g
+1,Chili Paneer,Paneer,120,g
+1,Chili Paneer,Onion,50,g
+1,Chili Paneer,Capsicum,50,g
+1,Chili Paneer,Garlic,5,g
+1,Chili Paneer,Ginger,5,g
+1,Chili Paneer,Soy Sauce,20,ml
+1,Chili Paneer,Chili Sauce,15,ml
+1,Chili Paneer,Salt,2,g
+1,Chili Paneer,Oil For Fry,50,ml
+1,Chili Paneer,Cornflour,15,g
+1,Chilli Mushroom,Mushroom,150,g
+1,Chilli Mushroom,Onion,50,g
+1,Chilli Mushroom,Capsicum,50,g
+1,Chilli Mushroom,Garlic,5,g
+1,Chilli Mushroom,Ginger,5,g
+1,Chilli Mushroom,Soy Sauce,20,ml
+1,Chilli Mushroom,Chili Sauce,15,ml
+1,Chilli Mushroom,Salt,2,g
+1,Chilli Mushroom,Oil,30,ml
+1,Crispy Veg,Carrot,50,g
+1,Crispy Veg,Beans,50,g
+1,Crispy Veg,Cabbage,50,g
+1,Crispy Veg,Maida,30,g
+1,Crispy Veg,Cornflour,20,g
+1,Crispy Veg,Water,50,ml
+1,Crispy Veg,Salt,2,g
+1,Crispy Veg,Oil For Fry,150,ml
+1,Veg Fingers,Carrot,60,g
+1,Veg Fingers,Beans,60,g
+1,Veg Fingers,Maida,30,g
+1,Veg Fingers,Red Chili Powder,3,g
+1,Veg Fingers,Black Pepper,2,g
+1,Veg Fingers,Oil For Fry,100,ml
+1,Veg Spring Roll,Cabbage,50,g
+1,Veg Spring Roll,Carrot,40,g
+1,Veg Spring Roll,Beans,40,g
+1,Veg Spring Roll,Spring Roll Sheets,4,pcs
+1,Veg Spring Roll,Soy Sauce,15,ml
+1,Veg Spring Roll,Oil For Fry,100,ml
+1,Szechuan Veg Balls,Cabbage,50,g
+1,Szechuan Veg Balls,Carrot,50,g
+1,Szechuan Veg Balls,Capsicum,50,g
+1,Szechuan Veg Balls,Maida,30,g
+1,Szechuan Veg Balls,Cornflour,20,g
+1,Szechuan Veg Balls,Szechuan Sauce,30,ml
+1,Szechuan Veg Balls,Oil For Fry,100,ml
+1,Chili Garlic Noodles,Noodles,150,g
+1,Chili Garlic Noodles,Carrot,40,g
+1,Chili Garlic Noodles,Capsicum,30,g
+1,Chili Garlic Noodles,Onion,30,g
+1,Chili Garlic Noodles,Garlic,8,g
+1,Chili Garlic Noodles,Chili Sauce,20,ml
+1,Chili Garlic Noodles,Soy Sauce,15,ml
+1,Chili Garlic Noodles,Oil,15,ml
+1,Mushroom Chowmein,Noodles,150,g
+1,Mushroom Chowmein,Mushroom,100,g
+1,Mushroom Chowmein,Carrot,30,g
+1,Mushroom Chowmein,Capsicum,30,g
+1,Mushroom Chowmein,Onion,20,g
+1,Mushroom Chowmein,Soy Sauce,15,ml
+1,Mushroom Chowmein,Oil,15,ml
+1,Paneer Chowmein,Noodles,150,g
+1,Paneer Chowmein,Paneer,100,g
+1,Paneer Chowmein,Carrot,30,g
+1,Paneer Chowmein,Capsicum,30,g
+1,Paneer Chowmein,Onion,20,g
+1,Paneer Chowmein,Soy Sauce,15,ml
+1,Paneer Chowmein,Oil,15,ml
+1,Veg Hakka Noodles,Noodles,150,g
+1,Veg Hakka Noodles,Carrot,40,g
+1,Veg Hakka Noodles,Capsicum,30,g
+1,Veg Hakka Noodles,Onion,30,g
+1,Veg Hakka Noodles,Soy Sauce,15,ml
+1,Veg Hakka Noodles,Oil,15,ml
+1,Curry Noodles,Noodles,150,g
+1,Curry Noodles,Carrot,40,g
+1,Curry Noodles,Capsicum,30,g
+1,Curry Noodles,Onion,30,g
+1,Curry Noodles,Curry Powder,10,g
+1,Curry Noodles,Oil,15,ml
+1,Curry Noodles,Salt,2,g
+1,Mexican Burrito,Tortilla,1,pcs
+1,Mexican Burrito,Rice,100,g
+1,Mexican Burrito,Black Beans,80,g
+1,Mexican Burrito,Bell Pepper,40,g
+1,Mexican Burrito,Onion,30,g
+1,Mexican Burrito,Tomato Salsa,50,g
+1,Mexican Burrito,Cream,30,ml
+1,Mexican Burrito,Cheese,40,g
+1,Mexican Burrito,Garlic,5,g
+1,Mexican Burrito,Olive Oil,10,ml
+1,Loaded Nachos,Nachos,80,g
+1,Loaded Nachos,Cheese,70,g
+1,Loaded Nachos,Black Beans,60,g
+1,Loaded Nachos,Jalapenos,15,g
+1,Loaded Nachos,Olives,20,g
+1,Loaded Nachos,Tomato Salsa,50,g
+1,Loaded Nachos,Cream,30,ml
+1,Loaded Nachos,Onion,20,g
+1,Mexican Quesadilla,Tortilla,1,pcs
+1,Mexican Quesadilla,Cheese,80,g
+1,Mexican Quesadilla,Bell Pepper,40,g
+1,Mexican Quesadilla,Onion,30,g
+1,Mexican Quesadilla,Tomato,30,g
+1,Mexican Quesadilla,Cumin Seeds,3,g
+1,Mexican Quesadilla,Red Chili Powder,3,g
+1,Mexican Quesadilla,Olive Oil,10,ml
+1,Mexican Hot Pot,Rice,100,g
+1,Mexican Hot Pot,Black Beans,70,g
+1,Mexican Hot Pot,Bell Pepper,40,g
+1,Mexican Hot Pot,Sweet Corn,50,g
+1,Mexican Hot Pot,Tomato Salsa,50,g
+1,Mexican Hot Pot,Cheese,50,g
+1,Mexican Hot Pot,Onion,30,g
+1,Mexican Hot Pot,Garlic,5,g
+1,Mexican Hot Pot,Olive Oil,10,ml
+1,Paneer Butter Masala,Paneer,150,g
+1,Paneer Butter Masala,Butter,30,g
+1,Paneer Butter Masala,Cream,40,ml
+1,Paneer Butter Masala,Tomato,100,g
+1,Paneer Butter Masala,Onion,50,g
+1,Paneer Butter Masala,Ginger,5,g
+1,Paneer Butter Masala,Garlic,5,g
+1,Paneer Butter Masala,Green Chili,2,g
+1,Paneer Butter Masala,Kasuri Methi,1,g
+1,Paneer Butter Masala,Garam Masala,2,g
+1,Paneer Butter Masala,Coriander Powder,2,g
+1,Paneer Butter Masala,Red Chili Powder,2,g
+1,Paneer Butter Masala,Oil,20,ml
+1,Paneer Butter Masala,Salt,2,g
+1,Malai Kofta,Paneer,100,g
+1,Malai Kofta,Potato,80,g
+1,Malai Kofta,Maida,10,g
+1,Malai Kofta,Cream,30,ml
+1,Malai Kofta,Tomato,90,g
+1,Malai Kofta,Onion,50,g
+1,Malai Kofta,Ginger,5,g
+1,Malai Kofta,Garlic,5,g
+1,Malai Kofta,Green Chili,2,g
+1,Malai Kofta,Oil For Fry,100,ml
+1,Malai Kofta,Garam Masala,2,g
+1,Malai Kofta,Coriander Powder,2,g
+1,Malai Kofta,Salt,2,g
+1,Vegetable Korma,Carrot,40,g
+1,Vegetable Korma,Beans,40,g
+1,Vegetable Korma,Green Peas,40,g
+1,Vegetable Korma,Potato,30,g
+1,Vegetable Korma,Coconut Milk,100,ml
+1,Vegetable Korma,Onion,40,g
+1,Vegetable Korma,Ginger,5,g
+1,Vegetable Korma,Garlic,5,g
+1,Vegetable Korma,Green Chili,2,g
+1,Vegetable Korma,Cumin Powder,2,g
+1,Vegetable Korma,Coriander Powder,2,g
+1,Vegetable Korma,Turmeric Powder,1,g
+1,Vegetable Korma,Garam Masala,2,g
+1,Vegetable Korma,Oil,20,ml
+1,Vegetable Korma,Salt,2,g
+1,Paneer Bhurji,Paneer,130,g
+1,Paneer Bhurji,Onion,60,g
+1,Paneer Bhurji,Tomato,50,g
+1,Paneer Bhurji,Ginger,5,g
+1,Paneer Bhurji,Green Chili,2,g
+1,Paneer Bhurji,Cumin Seeds,1,g
+1,Paneer Bhurji,Coriander Powder,2,g
+1,Paneer Bhurji,Turmeric Powder,1,g
+1,Paneer Bhurji,Oil,15,ml
+1,Paneer Bhurji,Salt,2,g
+1,Aloo Mutter,Potato,100,g
+1,Aloo Mutter,Green Peas,50,g
+1,Aloo Mutter,Tomato,70,g
+1,Aloo Mutter,Onion,50,g
+1,Aloo Mutter,Ginger,5,g
+1,Aloo Mutter,Garlic,5,g
+1,Aloo Mutter,Green Chili,2,g
+1,Aloo Mutter,Cumin Seeds,1,g
+1,Aloo Mutter,Coriander Powder,2,g
+1,Aloo Mutter,Turmeric Powder,1,g
+1,Aloo Mutter,Oil,20,ml
+1,Aloo Mutter,Salt,2,g
+1,Palak Paneer,Paneer,120,g
+1,Palak Paneer,Spinach,150,g
+1,Palak Paneer,Onion,50,g
+1,Palak Paneer,Ginger,5,g
+1,Palak Paneer,Garlic,5,g
+1,Palak Paneer,Cream,30,ml
+1,Palak Paneer,Garam Masala,2,g
+1,Palak Paneer,Oil,20,ml
+1,Palak Paneer,Salt,2,g
+1,Matar Paneer,Paneer,120,g
+1,Matar Paneer,Green Peas,70,g
+1,Matar Paneer,Onion,50,g
+1,Matar Paneer,Tomato,70,g
+1,Matar Paneer,Ginger,5,g
+1,Matar Paneer,Garlic,5,g
+1,Matar Paneer,Cumin Seeds,1,g
+1,Matar Paneer,Coriander Powder,2,g
+1,Matar Paneer,Turmeric Powder,1,g
+1,Matar Paneer,Oil,20,ml
+1,Matar Paneer,Salt,2,g
+1,Kadai Paneer,Paneer,130,g
+1,Kadai Paneer,Bell Pepper,80,g
+1,Kadai Paneer,Onion,60,g
+1,Kadai Paneer,Tomato,100,g
+1,Kadai Paneer,Ginger,5,g
+1,Kadai Paneer,Garlic,5,g
+1,Kadai Paneer,Kadai Masala,5,g
+1,Kadai Paneer,Oil,25,ml
+1,Kadai Paneer,Salt,2,g
+1,Mushroom Masala,Mushroom,150,g
+1,Mushroom Masala,Tomato,90,g
+1,Mushroom Masala,Onion,50,g
+1,Mushroom Masala,Cream,30,ml
+1,Mushroom Masala,Ginger,5,g
+1,Mushroom Masala,Garlic,5,g
+1,Mushroom Masala,Garam Masala,2,g
+1,Mushroom Masala,Oil,20,ml
+1,Mushroom Masala,Salt,2,g
+1,Malai Paneer,Paneer,130,g
+1,Malai Paneer,Cream,50,ml
+1,Malai Paneer,Onion,50,g
+1,Malai Paneer,Ginger,5,g
+1,Malai Paneer,Garlic,5,g
+1,Malai Paneer,Green Chili,2,g
+1,Malai Paneer,Garam Masala,2,g
+1,Malai Paneer,Oil,20,ml
+1,Malai Paneer,Salt,2,g
+1,Aloo Gobi,Potato,100,g
+1,Aloo Gobi,Cauliflower,100,g
+1,Aloo Gobi,Onion,50,g
+1,Aloo Gobi,Ginger,5,g
+1,Aloo Gobi,Green Chili,2,g
+1,Aloo Gobi,Cumin Seeds,1,g
+1,Aloo Gobi,Coriander Powder,2,g
+1,Aloo Gobi,Turmeric Powder,1,g
+1,Aloo Gobi,Oil,20,ml
+1,Aloo Gobi,Salt,2,g
+1,Paneer Tikka Masala,Paneer,130,g
+1,Paneer Tikka Masala,Onion,50,g
+1,Paneer Tikka Masala,Tomato,100,g
+1,Paneer Tikka Masala,Yogurt,30,g
+1,Paneer Tikka Masala,Ginger,5,g
+1,Paneer Tikka Masala,Garlic,5,g
+1,Paneer Tikka Masala,Garam Masala,2,g
+1,Paneer Tikka Masala,Butter,20,g
+1,Paneer Tikka Masala,Oil,15,ml
+1,Paneer Tikka Masala,Salt,2,g
+1,Bhindi Masala,Okra,150,g
+1,Bhindi Masala,Onion,50,g
+1,Bhindi Masala,Ginger,5,g
+1,Bhindi Masala,Garlic,5,g
+1,Bhindi Masala,Cumin Seeds,1,g
+1,Bhindi Masala,Coriander Powder,2,g
+1,Bhindi Masala,Turmeric Powder,1,g
+1,Bhindi Masala,Oil,20,ml
+1,Bhindi Masala,Salt,2,g
+1,Dal Makhani,Black Lentils,100,g
+1,Dal Makhani,Red Kidney Beans,50,g
+1,Dal Makhani,Tomato,70,g
+1,Dal Makhani,Onion,50,g
+1,Dal Makhani,Ginger,5,g
+1,Dal Makhani,Garlic,5,g
+1,Dal Makhani,Butter,30,g
+1,Dal Makhani,Cream,20,ml
+1,Dal Makhani,Garam Masala,2,g
+1,Dal Makhani,Oil,15,ml
+1,Dal Makhani,Salt,2,g
+1,Rajma Chawal,Red Kidney Beans,120,g
+1,Rajma Chawal,Onion,50,g
+1,Rajma Chawal,Tomato,70,g
+1,Rajma Chawal,Ginger,5,g
+1,Rajma Chawal,Garlic,5,g
+1,Rajma Chawal,Cumin Seeds,1,g
+1,Rajma Chawal,Coriander Powder,2,g
+1,Rajma Chawal,Turmeric Powder,1,g
+1,Rajma Chawal,Oil,15,ml
+1,Rajma Chawal,Salt,2,g
+1,Rajma Chawal,Rice,150,g
+1,Mix Veg Curry,Carrot,40,g
+1,Mix Veg Curry,Beans,40,g
+1,Mix Veg Curry,Potato,30,g
+1,Mix Veg Curry,Cauliflower,40,g
+1,Mix Veg Curry,Onion,50,g
+1,Mix Veg Curry,Tomato,70,g
+1,Mix Veg Curry,Ginger,5,g
+1,Mix Veg Curry,Garlic,5,g
+1,Mix Veg Curry,Cumin Seeds,1,g
+1,Mix Veg Curry,Coriander Powder,2,g
+1,Mix Veg Curry,Turmeric Powder,1,g
+1,Mix Veg Curry,Oil,20,ml
+1,Mix Veg Curry,Salt,2,g
+1,Shahi Paneer,Paneer,130,g
+1,Shahi Paneer,Cream,40,ml
+1,Shahi Paneer,Onion,50,g
+1,Shahi Paneer,Cashew,20,g
+1,Shahi Paneer,Almonds,10,g
+1,Shahi Paneer,Ginger,5,g
+1,Shahi Paneer,Garlic,5,g
+1,Shahi Paneer,Saffron,1,g
+1,Shahi Paneer,Garam Masala,2,g
+1,Shahi Paneer,Oil,20,ml
+1,Shahi Paneer,Salt,2,g
+1,Chana Masala,Chickpeas,150,g
+1,Chana Masala,Onion,50,g
+1,Chana Masala,Tomato,70,g
+1,Chana Masala,Ginger,5,g
+1,Chana Masala,Garlic,5,g
+1,Chana Masala,Cumin Seeds,1,g
+1,Chana Masala,Coriander Powder,2,g
+1,Chana Masala,Turmeric Powder,1,g
+1,Chana Masala,Red Chili Powder,2,g
+1,Chana Masala,Oil,20,ml
+1,Chana Masala,Salt,2,g
+1,Cheese Tomato,Cheese,100,g
+1,Cheese Tomato,Tomato,100,g
+1,Cheese Tomato,Onion,50,g
+1,Cheese Tomato,Garlic,5,g
+1,Cheese Tomato,Basil,2,g
+1,Cheese Tomato,Oregano,2,g
+1,Cheese Tomato,Oil,15,ml
+1,Cheese Tomato,Salt,2,g
+1,Paneer Lababdar,Paneer,130,g
+1,Paneer Lababdar,Tomato,90,g
+1,Paneer Lababdar,Cashew,20,g
+1,Paneer Lababdar,Onion,50,g
+1,Paneer Lababdar,Cream,30,ml
+1,Paneer Lababdar,Ginger,5,g
+1,Paneer Lababdar,Garlic,5,g
+1,Paneer Lababdar,Green Chili,2,g
+1,Paneer Lababdar,Garam Masala,2,g
+1,Paneer Lababdar,Oil,20,ml
+1,Paneer Lababdar,Salt,2,g
+1,Chapati,Wheat Flour,40,g
+1,Chapati,Water,25,ml
+1,Chapati,Oil,2,ml
+1,Chapati,Salt,1,g
+1,Tandoori Roti,Maida,50,g
+1,Tandoori Roti,Water,30,ml
+1,Tandoori Roti,Oil,3,ml
+1,Tandoori Roti,Salt,1,g
+1,Plain Naan,Maida,70,g
+1,Plain Naan,Yeast,2,g
+1,Plain Naan,Milk,35,ml
+1,Plain Naan,Yogurt,25,g
+1,Plain Naan,Sugar,3,g
+1,Plain Naan,Oil,5,ml
+1,Plain Naan,Salt,1,g
+1,Butter Naan,Maida,70,g
+1,Butter Naan,Yeast,2,g
+1,Butter Naan,Milk,35,ml
+1,Butter Naan,Yogurt,25,g
+1,Butter Naan,Sugar,3,g
+1,Butter Naan,Butter,15,g
+1,Butter Naan,Salt,1,g
+1,Cheese Naan,Maida,70,g
+1,Cheese Naan,Yeast,2,g
+1,Cheese Naan,Milk,35,ml
+1,Cheese Naan,Yogurt,25,g
+1,Cheese Naan,Sugar,3,g
+1,Cheese Naan,Cheese,40,g
+1,Cheese Naan,Butter,10,g
+1,Cheese Naan,Salt,1,g
+1,Garlic Naan,Maida,70,g
+1,Garlic Naan,Yeast,2,g
+1,Garlic Naan,Milk,35,ml
+1,Garlic Naan,Yogurt,25,g
+1,Garlic Naan,Sugar,3,g
+1,Garlic Naan,Garlic,8,g
+1,Garlic Naan,Butter,10,g
+1,Garlic Naan,Salt,1,g
+1,Cheese Garlic Naan,Maida,70,g
+1,Cheese Garlic Naan,Yeast,2,g
+1,Cheese Garlic Naan,Milk,35,ml
+1,Cheese Garlic Naan,Yogurt,25,g
+1,Cheese Garlic Naan,Sugar,3,g
+1,Cheese Garlic Naan,Cheese,40,g
+1,Cheese Garlic Naan,Garlic,8,g
+1,Cheese Garlic Naan,Butter,10,g
+1,Cheese Garlic Naan,Salt,1,g
+1,Stuffed Naan,Maida,70,g
+1,Stuffed Naan,Yeast,2,g
+1,Stuffed Naan,Milk,35,ml
+1,Stuffed Naan,Yogurt,25,g
+1,Stuffed Naan,Sugar,3,g
+1,Stuffed Naan,Paneer,40,g
+1,Stuffed Naan,Potato,30,g
+1,Stuffed Naan,Cumin Seeds,3,g
+1,Stuffed Naan,Red Chili Powder,3,g
+1,Stuffed Naan,Butter,10,g
+1,Stuffed Naan,Salt,1,g
+1,Aloo Paratha,Wheat Flour,60,g
+1,Aloo Paratha,Potato,40,g
+1,Aloo Paratha,Green Chili,3,g
+1,Aloo Paratha,Coriander Leaves,5,g
+1,Aloo Paratha,Cumin Seeds,3,g
+1,Aloo Paratha,Salt,3,g
+1,Aloo Paratha,Oil,10,ml
+1,Mooli Paratha,Wheat Flour,60,g
+1,Mooli Paratha,Radish,50,g
+1,Mooli Paratha,Green Chili,3,g
+1,Mooli Paratha,Coriander Leaves,5,g
+1,Mooli Paratha,Salt,3,g
+1,Mooli Paratha,Red Chili Powder,3,g
+1,Mooli Paratha,Oil,10,ml
+1,Lachha Paratha,Wheat Flour,80,g
+1,Lachha Paratha,Water,40,ml
+1,Lachha Paratha,Ghee,15,g
+1,Lachha Paratha,Salt,1,g
+1,Paneer Paratha,Wheat Flour,60,g
+1,Paneer Paratha,Paneer,50,g
+1,Paneer Paratha,Green Chili,3,g
+1,Paneer Paratha,Coriander Leaves,5,g
+1,Paneer Paratha,Cumin Seeds,3,g
+1,Paneer Paratha,Salt,3,g
+1,Paneer Paratha,Oil,10,ml
+1,Jeera Rice,Rice,100,g
+1,Jeera Rice,Cumin Seeds,3,g
+1,Jeera Rice,Ghee,10,g
+1,Jeera Rice,Water,200,ml
+1,Jeera Rice,Salt,2,g
+1,Veg Pulao,Rice,100,g
+1,Veg Pulao,Carrot,30,g
+1,Veg Pulao,Green Peas,30,g
+1,Veg Pulao,Beans,30,g
+1,Veg Pulao,Cumin Seeds,2,g
+1,Veg Pulao,Cloves,1,g
+1,Veg Pulao,Cardamom,1,g
+1,Veg Pulao,Cinnamon,1,g
+1,Veg Pulao,Ghee,10,g
+1,Veg Pulao,Water,200,ml
+1,Veg Pulao,Salt,2,g
+1,Veg Biryani,Rice,110,g
+1,Veg Biryani,Carrot,30,g
+1,Veg Biryani,Green Peas,30,g
+1,Veg Biryani,Potato,30,g
+1,Veg Biryani,Tomato,20,g
+1,Veg Biryani,Onion,30,g
+1,Veg Biryani,Ginger,5,g
+1,Veg Biryani,Garlic,5,g
+1,Veg Biryani,Biryani Masala,5,g
+1,Veg Biryani,Saffron,1,g
+1,Veg Biryani,Yogurt,30,g
+1,Veg Biryani,Coriander Leaves,5,g
+1,Veg Biryani,Mint Leaves,5,g
+1,Veg Biryani,Ghee,15,g
+1,Veg Biryani,Water,250,ml
+1,Veg Biryani,Salt,3,g
+1,Veg Dum Biryani,Rice,120,g
+1,Veg Dum Biryani,Carrot,30,g
+1,Veg Dum Biryani,Green Peas,30,g
+1,Veg Dum Biryani,Potato,30,g
+1,Veg Dum Biryani,Tomato,20,g
+1,Veg Dum Biryani,Onion,40,g
+1,Veg Dum Biryani,Ginger,5,g
+1,Veg Dum Biryani,Garlic,5,g
+1,Veg Dum Biryani,Biryani Masala,6,g
+1,Veg Dum Biryani,Saffron,1,g
+1,Veg Dum Biryani,Yogurt,40,g
+1,Veg Dum Biryani,Coriander Leaves,6,g
+1,Veg Dum Biryani,Mint Leaves,6,g
+1,Veg Dum Biryani,Ghee,20,g
+1,Veg Dum Biryani,Water,280,ml
+1,Veg Dum Biryani,Salt,3,g
+1,Veg Fried Rice,Rice,120,g
+1,Veg Fried Rice,Carrot,30,g
+1,Veg Fried Rice,Green Peas,30,g
+1,Veg Fried Rice,Onion,30,g
+1,Veg Fried Rice,Soy Sauce,15,ml
+1,Veg Fried Rice,Oil,15,ml
+1,Veg Fried Rice,Ginger,3,g
+1,Veg Fried Rice,Garlic,3,g
+1,Veg Fried Rice,Salt,2,g
+1,Szechuan Fried Rice,Rice,120,g
+1,Szechuan Fried Rice,Carrot,30,g
+1,Szechuan Fried Rice,Green Peas,30,g
+1,Szechuan Fried Rice,Onion,30,g
+1,Szechuan Fried Rice,Szechuan Sauce,20,ml
+1,Szechuan Fried Rice,Oil,15,ml
+1,Szechuan Fried Rice,Ginger,3,g
+1,Szechuan Fried Rice,Garlic,3,g
+1,Szechuan Fried Rice,Salt,2,g
+1,Margherita Pizza,Maida,150,g
+1,Margherita Pizza,Tomato,100,g
+1,Margherita Pizza,Milk,50,ml
+1,Margherita Pizza,Cream,30,ml
+1,Margherita Pizza,Mozzarella Cheese,100,g
+1,Margherita Pizza,Basil Leaves,5,g
+1,Margherita Pizza,Olive Oil,15,ml
+1,Margherita Pizza,Garlic,5,g
+1,Margherita Pizza,Oregano,1,g
+1,Margherita Pizza,Salt,2,g
+1,Cheese Corn Pizza,Maida,150,g
+1,Cheese Corn Pizza,Tomato,80,g
+1,Cheese Corn Pizza,Milk,50,ml
+1,Cheese Corn Pizza,Cream,30,ml
+1,Cheese Corn Pizza,Mozzarella Cheese,120,g
+1,Cheese Corn Pizza,Sweet Corn,50,g
+1,Cheese Corn Pizza,Olive Oil,15,ml
+1,Cheese Corn Pizza,Garlic,5,g
+1,Cheese Corn Pizza,Oregano,1,g
+1,Cheese Corn Pizza,Salt,2,g
+1,Paneer Tikka Pizza,Maida,150,g
+1,Paneer Tikka Pizza,Paneer,120,g
+1,Paneer Tikka Pizza,Tomato,80,g
+1,Paneer Tikka Pizza,Bell Pepper,50,g
+1,Paneer Tikka Pizza,Onion,40,g
+1,Paneer Tikka Pizza,Olive Oil,15,ml
+1,Paneer Tikka Pizza,Garlic,5,g
+1,Paneer Tikka Pizza,Salt,2,g
+1,Veggie Supreme Pizza,Maida,150,g
+1,Veggie Supreme Pizza,Tomato,80,g
+1,Veggie Supreme Pizza,Mozzarella Cheese,110,g
+1,Veggie Supreme Pizza,Bell Pepper,50,g
+1,Veggie Supreme Pizza,Onion,40,g
+1,Veggie Supreme Pizza,Olives,30,g
+1,Veggie Supreme Pizza,Mushroom,40,g
+1,Veggie Supreme Pizza,Olive Oil,15,ml
+1,Veggie Supreme Pizza,Garlic,5,g
+1,Veggie Supreme Pizza,Oregano,1,g
+1,Veggie Supreme Pizza,Salt,2,g
+1,Spaghetti,Spaghetti Pasta,150,g
+1,Spaghetti,Tomato,120,g
+1,Spaghetti,Garlic,8,g
+1,Spaghetti,Olive Oil,15,ml
+1,Spaghetti,Oregano,1,g
+1,Spaghetti,Salt,2,g
+1,Red Sauce Pasta,Pasta,150,g
+1,Red Sauce Pasta,Tomato,120,g
+1,Red Sauce Pasta,Garlic,8,g
+1,Red Sauce Pasta,Olive Oil,15,ml
+1,Red Sauce Pasta,Oregano,1,g
+1,Red Sauce Pasta,Salt,2,g
+1,White Sauce Pasta,Pasta,150,g
+1,White Sauce Pasta,Butter,30,g
+1,White Sauce Pasta,Milk,80,ml
+1,White Sauce Pasta,Cream,40,ml
+1,White Sauce Pasta,Cheese,100,g
+1,White Sauce Pasta,Carrot,20,g
+1,White Sauce Pasta,Green Peas,20,g
+1,White Sauce Pasta,Capsicum,20,g
+1,White Sauce Pasta,Salt,2,g
+1,Mix Sauce Pasta,Pasta,150,g
+1,Mix Sauce Pasta,Tomato,80,g
+1,Mix Sauce Pasta,Butter,20,g
+1,Mix Sauce Pasta,Milk,50,ml
+1,Mix Sauce Pasta,Cream,30,ml
+1,Mix Sauce Pasta,Cheese,80,g
+1,Mix Sauce Pasta,Carrot,20,g
+1,Mix Sauce Pasta,Green Peas,20,g
+1,Mix Sauce Pasta,Capsicum,20,g
+1,Mix Sauce Pasta,Olive Oil,15,ml
+1,Mix Sauce Pasta,Garlic,5,g
+1,Mix Sauce Pasta,Oregano,1,g
+1,Mix Sauce Pasta,Salt,2,g
+1,Veg Delight Sandwich,Bread,2,pcs
+1,Veg Delight Sandwich,Carrot,30,g
+1,Veg Delight Sandwich,Cucumber,30,g
+1,Veg Delight Sandwich,Bell Pepper,30,g
+1,Veg Delight Sandwich,Lettuce,20,g
+1,Veg Delight Sandwich,Cheese,20,g
+1,Veg Delight Sandwich,Butter,10,g
+1,Veg Delight Sandwich,Mayonnaise,15,g
+1,Veg Delight Sandwich,Salt,1,g
+1,Veg Delight Sandwich,Pepper,1,g
+1,Cheese Grilled Sandwich,Bread,2,pcs
+1,Cheese Grilled Sandwich,Bell Pepper,30,g
+1,Cheese Grilled Sandwich,Onion,30,g
+1,Cheese Grilled Sandwich,Cheese,20,g
+1,Cheese Grilled Sandwich,Butter,10,g
+1,Cheese Grilled Sandwich,Mayonnaise,15,g
+1,Cheese Grilled Sandwich,Garlic,3,g
+1,Cheese Grilled Sandwich,Salt,1,g
+1,Cheese Grilled Sandwich,Pepper,1,g
+1,Paneer Tikka Sandwich,Bread,2,pcs
+1,Paneer Tikka Sandwich,Paneer,100,g
+1,Paneer Tikka Sandwich,Onion,30,g
+1,Paneer Tikka Sandwich,Capsicum,30,g
+1,Paneer Tikka Sandwich,Green Chutney,20,ml
+1,Paneer Tikka Sandwich,Butter,10,g
+1,Paneer Tikka Sandwich,Salt,1,g
+1,Mexican Sandwich,Bread,2,pcs
+1,Mexican Sandwich,Bell Pepper,30,g
+1,Mexican Sandwich,Onion,30,g
+1,Mexican Sandwich,Tomato,30,g
+1,Mexican Sandwich,Jalapenos,10,g
+1,Mexican Sandwich,Cheese,20,g
+1,Mexican Sandwich,Mayonnaise,15,g
+1,Mexican Sandwich,Butter,10,g
+1,Mexican Sandwich,Salt,1,g
+1,Corn Paneer Sandwich,Bread,2,pcs
+1,Corn Paneer Sandwich,Sweet Corn,50,g
+1,Corn Paneer Sandwich,Paneer,50,g
+1,Corn Paneer Sandwich,Mayonnaise,20,g
+1,Corn Paneer Sandwich,Onion,20,g
+1,Corn Paneer Sandwich,Butter,10,g
+1,Corn Paneer Sandwich,Cheese,20,g
+1,Corn Paneer Sandwich,Salt,1,g
+1,Classic Veg Burger,Burger Bun,1,pcs
+1,Classic Veg Burger,Burger Patty,1,pcs
+1,Classic Veg Burger,Lettuce,20,g
+1,Classic Veg Burger,Tomato,30,g
+1,Classic Veg Burger,Onion,20,g
+1,Classic Veg Burger,Cheese,20,g
+1,Classic Veg Burger,Mayonnaise,15,g
+1,Classic Veg Burger,Mustard Sauce,10,g
+1,Aloo Tikki Burger,Burger Bun,1,pcs
+1,Aloo Tikki Burger,Burger Patty,1,pcs
+1,Aloo Tikki Burger,Onion,20,g
+1,Aloo Tikki Burger,Red Chutney,15,ml
+1,Aloo Tikki Burger,Mayonnaise,15,g
+1,Aloo Tikki Burger,Lettuce,15,g
+1,Aloo Tikki Burger,Mustard Sauce,10,g
+1,Paneer Burger,Burger Bun,1,pcs
+1,Paneer Burger,Burger Patty,1,pcs
+1,Paneer Burger,Onion,30,g
+1,Paneer Burger,Mint Mayonnaise,20,g
+1,Paneer Burger,Lettuce,20,g
+1,Paneer Burger,Butter,10,g
+1,Cheese Burst Veg Burger,Burger Bun,1,pcs
+1,Cheese Burst Veg Burger,Burger Patty,1,pcs
+1,Cheese Burst Veg Burger,Cheese,30,g
+1,Cheese Burst Veg Burger,Lettuce,20,g
+1,Cheese Burst Veg Burger,Mayonnaise,15,g
+1,Cheese Burst Veg Burger,Butter,10,g
+1,Mexican Bean Burger,Burger Bun,1,pcs
+1,Mexican Bean Burger,Burger Patty,1,pcs
+1,Mexican Bean Burger,Salsa,20,g
+1,Mexican Bean Burger,Jalapenos,10,g
+1,Mexican Bean Burger,Cheese,20,g
+1,Mexican Bean Burger,Lettuce,20,g
+1,Mexican Bean Burger,Mayonnaise,15,g
+1,Mexican Bean Burger,Butter,10,g
+1,Pani Puri,Puris,6,pcs
+1,Pani Puri,Potato,40,g
+1,Pani Puri,Chickpeas,30,g
+1,Pani Puri,Tamarind Chutney,50,ml
+1,Pani Puri,Mint,5,g
+1,Pani Puri,Green Chili,1,g
+1,Bhel Puri,Puffed Rice,60,g
+1,Bhel Puri,Sev,20,g
+1,Bhel Puri,Onion,30,g
+1,Bhel Puri,Tomato,30,g
+1,Bhel Puri,Green Chutney,20,ml
+1,Bhel Puri,Tamarind Chutney,20,ml
+1,Bhel Puri,Chaat Masala,2,g
+1,Sev Puri,Flat Puris,6,pcs
+1,Sev Puri,Potato,40,g
+1,Sev Puri,Onion,20,g
+1,Sev Puri,Green Chutney,15,ml
+1,Sev Puri,Tamarind Chutney,15,ml
+1,Sev Puri,Sev,15,g
+1,Dahi Puri,Puris,6,pcs
+1,Dahi Puri,Potato,30,g
+1,Dahi Puri,Yogurt,40,g
+1,Dahi Puri,Tamarind Chutney,15,ml
+1,Dahi Puri,Green Chutney,10,ml
+1,Dahi Puri,Sev,15,g
+1,Samosa,Potato,60,g
+1,Samosa,Green Peas,20,g
+1,Samosa,Ginger,5,g
+1,Samosa,Green Chili,2,g
+1,Samosa,Cumin Seeds,1,g
+1,Samosa,Maida,60,g
+1,Samosa,Oil For Fry,150,ml
+1,Raj Kachori,Maida,100,g
+1,Raj Kachori,Potato,30,g
+1,Raj Kachori,Chickpeas,30,g
+1,Raj Kachori,Yogurt,40,g
+1,Raj Kachori,Tamarind Chutney,20,ml
+1,Raj Kachori,Green Chutney,20,ml
+1,Raj Kachori,Sev,20,g
+1,Raj Kachori,Water,100,ml
+1,Vada Pav,Potato,80,g
+1,Vada Pav,Ginger,3,g
+1,Vada Pav,Garlic,3,g
+1,Vada Pav,Mustard Seeds,1,g
+1,Vada Pav,Curry Leaves,1,g
+1,Vada Pav,Green Chili,2,g
+1,Vada Pav,Pav,1,pcs
+1,Vada Pav,Red Chutney,20,ml
+1,Vada Pav,Oil,10,ml
+1,Dabeli,Potato,60,g
+1,Dabeli,Garam Masala,5,g
+1,Dabeli,Pomegranate,10,g
+1,Dabeli,Onion,10,g
+1,Dabeli,Sev,10,g
+1,Dabeli,Peanut,10,g
+1,Dabeli,Pav,1,pcs
+1,Dabeli,Tamarind Chutney,20,ml
+1,Dabeli,Green Chutney,10,ml
+1,Aloo Tikki,Potato,80,g
+1,Aloo Tikki,Green Peas,20,g
+1,Aloo Tikki,Ginger,5,g
+1,Aloo Tikki,Green Chili,2,g
+1,Aloo Tikki,Chaat Masala,2,g
+1,Aloo Tikki,Oil For Fry,100,ml
+1,Vegetable Momos,Cabbage,40,g
+1,Vegetable Momos,Carrot,30,g
+1,Vegetable Momos,Onion,20,g
+1,Vegetable Momos,Ginger,5,g
+1,Vegetable Momos,Garlic,5,g
+1,Vegetable Momos,Maida,50,g
+1,Vegetable Momos,Chili Sauce,20,ml
+1,Pav Bhaji,Potato,50,g
+1,Pav Bhaji,Carrot,30,g
+1,Pav Bhaji,Cauliflower,30,g
+1,Pav Bhaji,Green Peas,20,g
+1,Pav Bhaji,Tomato,40,g
+1,Pav Bhaji,Onion,30,g
+1,Pav Bhaji,Butter,15,g
+1,Pav Bhaji,Pav,2,pcs
+1,Chole Bhature,Chickpeas,80,g
+1,Chole Bhature,Onion,30,g
+1,Chole Bhature,Tomato,40,g
+1,Chole Bhature,Ginger,3,g
+1,Chole Bhature,Garlic,3,g
+1,Chole Bhature,Chole Masala,3,g
+1,Chole Bhature,Maida,100,g
+1,Chole Bhature,Oil For Fry,150,ml
+1,Gulab Jamun,Khoya,40,g
+1,Gulab Jamun,Maida,10,g
+1,Gulab Jamun,Baking Soda,1,g
+1,Gulab Jamun,Milk,10,ml
+1,Gulab Jamun,Sugar,50,g
+1,Gulab Jamun,Cardamom,1,g
+1,Gulab Jamun,Oil For Fry,100,ml
+1,Rasgulla,Chhena,60,g
+1,Rasgulla,Sugar,50,g
+1,Rasgulla,Water,100,ml
+1,Rasgulla,Cardamom,1,g
+1,Rabri,Milk,200,ml
+1,Rabri,Sugar,20,g
+1,Rabri,Cardamom,1,g
+1,Rabri,Saffron,1,g
+1,Rabri,Almonds,5,g
+1,Rabri,Pistachio,5,g
+1,Jalebi,Maida,30,g
+1,Jalebi,Yogurt,20,g
+1,Jalebi,Baking Powder,1,g
+1,Jalebi,Sugar,50,g
+1,Jalebi,Water,40,ml
+1,Jalebi,Saffron,1,g
+1,Jalebi,Oil For Fry,100,ml
+1,Gajar Ka Halwa,Carrot,80,g
+1,Gajar Ka Halwa,Milk,100,ml
+1,Gajar Ka Halwa,Ghee,20,g
+1,Gajar Ka Halwa,Sugar,30,g
+1,Gajar Ka Halwa,Cardamom,1,g
+1,Gajar Ka Halwa,Almonds,5,g
+1,Gajar Ka Halwa,Cashew,5,g
+1,Kheer,Rice,30,g
+1,Kheer,Milk,150,ml
+1,Kheer,Sugar,20,g
+1,Kheer,Cardamom,1,g
+1,Kheer,Cashew,5,g
+1,Kheer,Raisin,5,g
+1,Kheer,Almonds,5,g
+1,Brownie,Maida,40,g
+1,Brownie,Cocoa Powder,10,g
+1,Brownie,Sugar,30,g
+1,Brownie,Butter,30,g
+1,Brownie,Dark Chocolate,20,g
+1,Chocolate Lava Cake,Maida,30,g
+1,Chocolate Lava Cake,Sugar,30,g
+1,Chocolate Lava Cake,Butter,30,g
+1,Chocolate Lava Cake,Dark Chocolate,40,g
+1,Mango Mousse,Mango,80,g
+1,Mango Mousse,Cream,50,ml
+1,Mango Mousse,Sugar,20,g
+1,Mango Mousse,Gelatin,2,g
+1,Ice Cream,Milk,100,ml
+1,Ice Cream,Cream,50,ml
+1,Ice Cream,Sugar,20,g
+1,Ice Cream,Vanilla Essence,1,ml
+1,Mint Mojito,Mint Leaves,5,g
+1,Mint Mojito,Lemon,5,g
+1,Mint Mojito,Sugar,10,g
+1,Mint Mojito,Soda,150,ml
+1,Lemonade,Lemon,5,g
+1,Lemonade,Sugar,15,g
+1,Lemonade,Water,150,ml
+1,Fruit Punch,Mixed Fruit Juice,150,ml
+1,Fruit Punch,Sugar,5,g
+1,Fruit Punch,Lemon,5,g
+1,Masala Chai,Tea,5,g
+1,Masala Chai,Milk,100,ml
+1,Masala Chai,Water,100,ml
+1,Masala Chai,Sugar,10,g
+1,Masala Chai,Cardamom,1,g
+1,Masala Chai,Ginger,2,g
+1,Masala Chai,Cloves,1,g
+1,Iced Tea,Tea,5,g
+1,Iced Tea,Lemon,5,g
+1,Iced Tea,Sugar,10,g
+1,Green Tea,Green Tea,2,g
+1,Green Tea,Water,150,ml
+1,Green Tea,Honey,5,g
+1,Green Tea,Lemon,5,g
+1,Mango Lassi,Mango,100,g
+1,Mango Lassi,Yogurt,100,g
+1,Mango Lassi,Sugar,15,g
+1,Mango Lassi,Cardamom,1,g
+1,Sweet Lassi,Yogurt,150,g
+1,Sweet Lassi,Sugar,20,g
+1,Sweet Lassi,Cardamom,1,g
+1,Cold Coffee with Ice Cream,Milk,100,ml
+1,Cold Coffee with Ice Cream,Coffee,5,g
+1,Cold Coffee with Ice Cream,Sugar,10,g
+1,Cold Coffee with Ice Cream,Ice Cream,100,ml
+1,Cold Coffee,Milk,150,ml
+1,Cold Coffee,Coffee,5,g
+1,Cold Coffee,Sugar,10,g
+1,Chocolate Shake,Milk,150,ml
+1,Chocolate Shake,Chocolate,50,g
+1,Chocolate Shake,Sugar,10,g
+1,Vanilla Shake,Milk,150,ml
+1,Vanilla Shake,Vanilla Essence,2,ml
+1,Vanilla Shake,Sugar,10,g

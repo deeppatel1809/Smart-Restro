@@ -1,0 +1,51 @@
+.btn-outline-primary,
+.btn-outline-danger,
+.btn-outline-info {
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.menu-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 1.5rem;
+}
+
+.category-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-left: 4px solid #198754;
+  padding-left: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.toast-message {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  font-weight: 500;
+  z-index: 1050;
+  opacity: 0.95;
+  transition: opacity 0.3s ease-in-out;
+  animation: fadeSlideUp 3s forwards;
+}
+
+@keyframes fadeSlideUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  10%, 90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+.modal.fade.show {
+  opacity: 1;
+}
+
+.modal.fade {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
